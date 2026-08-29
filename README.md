@@ -26,7 +26,7 @@ marzban restart
 ### ابتدا قالب را با لینک زیر دانلود کنید
 
 ```bash
-sudo wget -N -P /var/lib/rebecca/templates/subscription/ https://raw.githubusercontent.com/Deepside-607/Deepnus-Template/main/index.html
+sudo wget -N -P /var/lib/rebecca/templates/subscription/ https://raw.githubusercontent.com/Deepside-607/Deepnus-Template/main/index2.html
 ```
 ### سپس دستور زیر را بزنید تا تمپلیت ست شود
 
